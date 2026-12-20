@@ -176,6 +176,15 @@ ul.plain li { margin: 0.35rem 0; }
   font-size: 0.85rem;
 }
 
+.employer {
+  margin: 0 0 1.1rem;
+}
+
+.employer strong {
+  color: var(--accent);
+  font-weight: 600;
+}
+
 .timeline {
   margin: 0;
   padding: 0;
